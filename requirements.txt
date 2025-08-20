@@ -1,0 +1,20 @@
+# Server va Client uchun umumiy kutubxonalar
+pillow
+customtkinter
+speechrecognition
+pydub
+vosk
+websocket-client
+opencv-python
+webrtcvad
+sounddevice
+numpy
+
+# Server uchun qo‘shimcha
+flask
+flask-socketio
+eventlet
+pip install pyinstaller
+pip install customtkinter pillow numpy sounddevice soundfile pydub speechrecognition plyer
+# agar websockets / aiortc kerak bo'lsa:
+# pip install aiortc
